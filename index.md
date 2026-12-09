@@ -1,7 +1,7 @@
 # ReadXP — Privacy Policy
 
 **Effective Date:** April 20, 2026  
-**Last Updated:** November 20, 2026  
+**Last Updated:** December 9, 2026  
 **App Name:** ReadXP — RPG Reading Tracker  
 **Package:** com.readxp.app  
 **Developer:** Barbaros Uzunköprü  
@@ -81,6 +81,19 @@ The Tavern is ReadXP's social place: friends, reading clubs, club chat, notes on
 
 **Leaving.** Settings → Tavern → switch off **In the Tavern** (and confirm) leaves the Tavern: your club memberships and club activity, your chat messages and room notes, your public reading lists, your Reader of the Month records, your shared Library, your username, your card and your friendships are removed. Deleting your account, or all your data, does the same.
 
+### 2h. Book Search
+When you search for a book, your search words are sent to the public book catalogues the app asks: **Google Books**, **Apple Books** and **Open Library**.
+
+If those do not find your book, the words are also sent to ReadXP's own server (**Firebase Cloud Functions**, Google LLC, in the United States) and from there to **Hardcover** (hardcover.app). The server keeps the books it finds in ReadXP's shared book catalogue, and the words of a search for 30 days, so that the same search by another reader is answered at once. These records are not linked to you.
+
+To use ReadXP's server without signing in, the app creates an **anonymous account** for you. It holds no name, email or other detail about you; it only lets the server count your searches (at most 60 a day) and prevent misuse.
+
+When you add a book by hand that no catalogue knew, its **title, author and page count** go into ReadXP's shared book catalogue so other readers can find it. Your name and account are not stored with it, and your cover photo never is. Anyone can report a wrong or offensive book in the catalogue; a report is stored without your account's identity.
+
+If no catalogue knows the book, the app may look it up on the public websites of the Turkish bookshops **Kitapyurdu** and **D&R**, directly from your device, the way a web browser would. Those sites receive the search like any visit to them.
+
+**Cover photos** you take or choose for your books are stored in your private cloud backup (**Firebase Storage**, Google LLC) when you are signed in; only your account can read them.
+
 ---
 
 ## 3. How We Use Your Data
@@ -94,6 +107,8 @@ The Tavern is ReadXP's social place: friends, reading clubs, club chat, notes on
 | Email / User ID | Account login and cloud sync |
 | Subscription status | Unlocking Premium features |
 | Cloud data | Cross-device sync and backup |
+| Search words | Finding books (§2h); kept 30 days, not linked to you |
+| Books added by hand (title, author, pages) | ReadXP's shared book catalogue, without your identity (§2h) |
 
 We do **not** sell, share, or disclose your personal data to third parties except as described in §4. If you join the Tavern, other readers see what §2g lists.
 
@@ -108,8 +123,13 @@ ReadXP uses the following third-party services, each governed by their own priva
 | Firebase Authentication | Sign-in & user accounts | https://firebase.google.com/support/privacy |
 | Firebase Firestore | Cloud data storage (Premium); Tavern records (§2g) | https://firebase.google.com/support/privacy |
 | Firebase Crashlytics | Crash & error diagnostics | https://firebase.google.com/support/privacy |
-| Google Books | Looking up the title and cover of the book a friend is reading (§2g) | https://policies.google.com/privacy |
-| Apple (Apple Books look-up) | Looking up the title and cover of the book a friend is reading (§2g) | https://www.apple.com/legal/privacy/ |
+| Firebase Hosting (readxp-events.web.app, our own site) | Downloading seasonal content (pictures and gift lists) and the Bookshop's shelves. Like any web request, this carries your device's network address; nothing about you or your reading is sent | https://firebase.google.com/support/privacy |
+| Google Books | Book search (§2h); the title and cover of the book a friend is reading (§2g) | https://policies.google.com/privacy |
+| Apple (Apple Books look-up) | Book search (§2h); the title and cover of the book a friend is reading (§2g) | https://www.apple.com/legal/privacy/ |
+| Open Library | Book search (§2h) | https://archive.org/about/terms.php |
+| Firebase Cloud Functions | Book search server and shared book catalogue (§2h) | https://firebase.google.com/support/privacy |
+| Hardcover | Book search, through ReadXP's server (§2h) | https://hardcover.app/pages/privacy-policy-2 |
+| Firebase Storage | Your cover photos (private backup, §2h) | https://firebase.google.com/support/privacy |
 | Google Play Billing | Payment processing | https://policies.google.com/privacy |
 | RevenueCat | Subscription management | https://www.revenuecat.com/privacy |
 
@@ -185,3 +205,5 @@ If you have questions about this Privacy Policy, please contact:
 **Barbaros Uzunköprü**  
 Email: **readxp.app@gmail.com**  
 Google Play listing: `com.readxp.app`
+
+Copyright and takedown requests: see [Copyright](copyright).
